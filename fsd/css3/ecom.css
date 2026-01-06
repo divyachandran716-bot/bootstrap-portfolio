@@ -1,0 +1,37 @@
+/* element selectors */
+h1{
+    background-color: rgb(225,142,34);
+    text-align: center;
+
+}
+
+/* group selectors */
+
+h2{
+    background-color: rgb(54,209,93);
+}
+
+p{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+*{
+    font-family: monospace;
+    font-size: large;
+}
+
+.demo{
+    background-color: rgb(210, 188, 188);
+    text-align: center;
+    border-style: solid;
+    margin-top: 15px;
+}
+
+#pic{
+    border-radius: 40%;
+    border: 10px dashed aqua;
+    padding: 15px;
+    height: 250px;
+    width: 250px;
+} 

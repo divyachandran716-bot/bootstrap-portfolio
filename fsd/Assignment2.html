@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment2</title>
+</head>
+<body>
+    <header>
+        <h1 style="text-align: center;">Personal Portfolio</h1>
+        <nav>
+            
+            <a href="#about">About</a><br>
+            <a href="#project">Projects</a><br>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <img src="Build-Your-Portfolio-768x480.png" alt="Picture" height="300" width="70%">
+        <p>  Hello! My name is Divya, and I am currently learning web design and development. I enjoy creating clean and simple websites
+            using HTML, CSS, and basic frontend tools. I am passionatee about improving my skills and building creative projects. My goal is 
+            to continue growing as a developer and build a career in the field of web development and UI design. This  
+        portfolio highlights my skills, projects, and dedication to learning.      </p>
+    </section>
+
+    <section id="project">
+      <fieldset><h2 style="text-align: center;">My Projects</h2>
+
+        <div class="project-box">
+            <h3>Project 1: My Simple Web Page</h3>
+            <p>Hello, This is my simple HTML web page. In this project, I used the heading tag for titles, the paragraph tag
+        for text, the image tag to display picture, and the anchor tag to add links. HTML makes it easy to structure and
+        present information on the web. This project follows proper semantic structure and helps in understanding how HTML 
+        acts as the foundation for web development. </p>
+
+            <a href="simple.html" >View Project</a>
+        </div>
+
+        <div class="project-box">
+            <h3>Project 2:Student Registration Form</h3>
+            <p>
+                The Student Registration Form is designed using basic HTML form elements. It contains fields such as full name,
+                email, mobile number, date of birth, gender selection, course selection, and address. The form uses labels and 
+                input tags to collect user information in a structured way. Dropdown menu are created using the select tag, and
+                input validation is added using the required attribute. This project helps in understanding how HTML forms work 
+                and how user data can be collected through a web page.</p>
+
+            <a href="studentregister.html">View Project</a>
+        </div>
+
+        <div class="project-box">
+            <h3>Project 3:Portfolio Page</h3>
+            <p>
+                Hello, My name is Divya Chandran. I am a student in Entri who loves learning web development.
+            This potfolio shows my skills, projects, and my contact details. </p>
+            <a href="myportfolio.html">View Project</a>
+        </div></fieldset>
+    </section>
+
+    <section id="contact">
+        <fieldset>
+<legend><h2>Contact Me</h2></legend>
+
+        <form action="#" method="post">
+            <label>Name:</label>
+            <input type="text" name="name" placeholder="Enter Your Name" required>
+            <br><br>
+            <label>Email:</label>
+            <input type="email" name="email" placeholder="Enter your email" required>
+            <br><br>
+            <label>Subject:</label>
+            <input type="text" name="subject" id="subject" placeholder="Enter your subject" required minlength="5">
+            <br><br>
+            <label>Message:</label>
+            <textarea name="message" rows="5" placeholder="Write your message here"></textarea>
+            <br><br>
+            <button type="submit">Send Message</button>
+        </form> </fieldset>
+    </section>
+
+    <hr>
+    <footer><small>&copy;2025 My personal portfolio| All Right reserved </small></footer>
+    
+</body>
+</html>

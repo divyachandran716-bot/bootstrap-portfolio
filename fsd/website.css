@@ -1,0 +1,269 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins',sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2c3e50;
+    padding: 12px 40px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+}
+
+.logo-area img {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+.site-name {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #f1c40f;
+}
+
+.main {
+    display: flex;
+    gap: 40px;
+    padding: 60px;
+}
+
+.text {
+    width: 50%;
+    line-height: 1.7;
+    color: #444;
+}
+
+.image-box {
+    width: 50%;
+}
+
+.image-box img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 30px;
+    padding: 40px 60px;
+}
+
+.project-box {
+    text-align: center;
+ }
+
+ .project-box img {
+    width: 100%;
+    border-radius: 60px;
+   /* box-shadow: 0 88px 20px rgba(0,0,0,0.1);*/
+ }
+
+ .project-box p {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #555;
+    border-radius: 60px;
+    text-align: center;
+
+ }
+
+ .project-box h3{
+    margin-top: 10px;
+    font-size: 14px;
+    color: black;
+ }
+
+.whatsapp-btn{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+  /*  background: #25D366; */
+    padding: 12px;
+    border-radius: 50%;
+   box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+    cursor: pointer;
+}
+
+.whatsapp-btn img {
+    width: 35px;
+    height: 35px;
+}
+
+/*.footer{
+    background-color: #2c3e50;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+
+}  */
+
+
+.footer {
+    position: relative;
+    width: 100%;
+    background: #2c3e50;
+    min-height: 100px;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.menu{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 0;
+    flex-wrap: wrap;
+
+}
+
+.menu_item{
+    list-style: none;
+}
+
+
+.menu_link{
+    font-size: 1.2rem;
+    color: #fff;
+    margin: 0 10px;
+    display: inline-block;
+    transition: 0.5s;
+    text-decoration: none;
+    opacity: 0.75;
+    font-weight: 300;
+}
+
+.menu_link:hover{
+    opacity: 1;
+}
+
+.footer p{
+    color: #fff;
+    margin: 15px 0 10px 0;
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.home-sci a{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: 2px solid #0ef; 
+    border-radius: 50%;
+    font-size: 20px;
+    color: #0ef;
+    text-decoration: none;
+    margin: 30px 15px 30px 0;
+}
+
+.home-sci a:hover{
+    background: #0ef;
+    color: #081b29;
+    box-shadow: 0 0 2px #0ef;
+}
+
+
+
+
+.home{
+    position: relative;
+    width: 100%;
+    justify-content: space-between;
+    height: 100vh;
+    background: url(wp4579224.webp)no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 70px 10% 0;
+}
+
+.home-content{
+    
+    max-width: 600px;
+}
+
+.home-content h3{
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.home-content h1{
+    font-size: 56px;
+    font-weight: 700;
+    margin: -3px 0;
+}
+
+.home-content p{
+    font-size: 20px;
+    
+
+}
+
+@media(max-width: 768px){
+    .nav-links{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .navbar{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .main{
+        flex-direction: column;
+        padding: 20px;
+    }
+    .projects{
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media(min-width: 769px) and (max-width: 1024px){
+    .projects{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(min-width: 1025px){
+    .projects{
+        grid-template-columns: repeat(4,1fr);
+    }
+}

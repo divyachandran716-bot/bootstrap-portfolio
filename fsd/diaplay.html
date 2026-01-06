@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display demo</title>
+    <style>
+        body {
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            padding: 20px;
+            line-height: 1.4;
+        }
+
+        .box {
+            border: 2px solid rgb(161, 90, 228);
+            padding: 8px;
+            margin: 6px;
+            background: rgb(241, 214, 214);
+        }
+
+        .block {
+            display: block;
+            width: 60%;
+        }
+
+        small.note {
+            display: block;
+            color: #666;
+            margin-top: 4px;
+        }
+
+        .inline {
+            display: inline;
+            background: #a3bae4;
+        }
+
+
+        .inline-block {
+            display: inline-block;
+            width: 160px;
+            height: 60px;
+            vertical-align: top;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .flex-container{
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            border-color: #0077b6;
+        }
+        .flex-item{
+            padding: 12px;
+            background: #cafef8;
+        }
+
+        .grid-container{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            border-color: #2e9d8f;
+        }
+        .grid-item{
+            padding: 12px;
+            background: #e9f5fe;
+        }
+
+        .table{
+            display: table;
+            width: 100%;
+            border-collapse: collapse;
+            border-color: #bdacac;
+        }
+        .row{
+            display: table-row;
+        }
+        .cell{
+            display: table-cell;
+            padding: 8px;
+            border: 10px solid #b38d8d;
+        }
+
+    
+    </style>
+</head>
+<body>
+    <h1>CSS <code>display</code> property-examples</h1>
+
+    <section>
+        <h2>Block</h2>
+        <div class="box block">CSS <strong>(Cascading Style Sheets)</strong> is a language designed to simplify the
+            process of
+            making web pages presentable.</div>
+        <small class="note">It allows you to apply styles to HTML documents by prescribing
+            colors, fonts, spacing, and positioning.</small>
+    </section>
+
+    <section>
+        <h2>Inline</h2>
+        <div class="box">
+            <span class="inline">Inline 1</span>
+            <span class="inline">Inline 1</span>
+            <span class="inline">Inline 1</span>
+        </div>
+        <small class="note">Inline elements cannot have width/height applied
+            (they size to content).
+        </small>
+    </section>
+
+    <section>
+        <h2>Inline-block</h2>
+        <div class="box">
+            <span class="inline-block">IB 1</span>
+            <span class="inline-block">IB 2</span>
+            <span class="Inline-block">IB 3</span>
+        </div>
+        <small class="note">Inline-blocks sit inline but accept width/height.</small>
+    </section>
+
+    <section>
+        <h2>Display: none</h2>
+        <div class="box">
+            <div class="hidden">You should not see me - I'm removed from layout.</div>
+            <div>Visible sibling (takes space as if hidden was never there).</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Flex</h2>
+        <div class="box flex-container">
+            <div class="flex-item">Flex 1(flexible)</div>
+            <div class="flex-item">Flex 2</div>
+            <div class="flex-item">Flex 3</div>
+        </div>
+        <small class="note">Flex is one-dimensional: control direction, alignment, wrapping.</small>
+    </section>
+
+    <section>
+        <h2>Grid</h2>
+        <div class="box grid-container">
+            <div class="grid-item">Grid A</div>
+            <div class="grid-item">Grid B</div>
+            <div class="grid-item">Grid C</div>
+            <div class="grid-item">Grid D</div>
+        </div>
+        <small class="note">Grid is two-dimensional: rows + columns.</small>
+    </section>
+
+    <section>
+        <h2>Table display</h2>
+        <div class="table box">
+            <div class="row">
+                <div class="cell">row1col1</div>
+                <div class="cell">row1col2</div>
+            </div>
+            <div class="row">
+                <div class="cell">row2col1</div>
+                <div class="cell">row2col2</div>
+            </div>
+        </div>
+    </section>
+
+
+
+</body>
+
+</html>
